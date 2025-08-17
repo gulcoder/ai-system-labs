@@ -168,7 +168,7 @@ Projektet strävar efter att följa moderna kodstandarder för att säkerställa
 ### Testning
 Projektet har 100 % testtäckning. Kör hela testsviten och generera en täckningsrapport med följande kommando:
 ```bash
-pytest --cov=src --cov-fail-under=100
+python -m pytest --cov=src --cov-fail-under=100
 ```
 
 Detta säkerställer att all kod i src-mappen är testad och att testerna misslyckas om täckningen sjunker under 100 %.
