@@ -56,7 +56,7 @@ cp .env.example .env
 ### Användning
 Alla moduler kan köras interaktivt i en Python-tolk. Starta den med kommandot python i terminalen.
 
-#### Textgenerering
+#### 1. Textgenerering
 ```bash 
 from src.text_generation import generate_text
 
@@ -70,7 +70,7 @@ print(generate_text("Artificiell intelligens och dess framtid.", "concise"))
 print(generate_text("Artificiell intelligens och dess framtid.", "factual"))
 ```
 
-#### Bildgenerering och Analys
+#### 2. Bildgenerering och Analys
 ```bash 
 from src.image_generation import generate_image
 from src.image_analysis import analyze_image
@@ -84,7 +84,7 @@ analysis = analyze_image(image_data['url'])
 print(f"Bildanalys: {analysis}")
 ```
 
-#### Text-till-Tal (TTS)
+#### 3. Text-till-Tal (TTS)
 ```bash
 from pathlib import Path
 from src.tts import text_to_speech
@@ -98,7 +98,7 @@ text_to_speech(
 print(f"Ljudfil sparad på: {output_file.resolve()}")
 ```
 
-#### Fine-Tuning
+#### 4. Fine-Tuning
 ```bash
 Processen sker i två steg: först tränar du modellen, sedan använder du den.
 
@@ -132,7 +132,7 @@ print(response.choices[0].message.content)
 
 ```
 
-#### RAG-Pipeline
+#### 5. RAG-Pipeline
 ```bash 
 Se till att du har placerat minst 10 .txt- eller .pdf-filer i mappen data/corpus/.
 
