@@ -1,0 +1,10 @@
+{"messages": [{"role": "user", "content": "Fråga: Vad är AI?"}, {"role": "assistant", "content": "AI står för artificiell intelligens."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är Python?"}, {"role": "assistant", "content": "Python är ett programmeringsspråk."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är maskininlärning?"}, {"role": "assistant", "content": "Maskininlärning är när datorer lär sig från data."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är en algoritm?"}, {"role": "assistant", "content": "En algoritm är en uppsättning instruktioner för att lösa ett problem."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är en databas?"}, {"role": "assistant", "content": "En databas är ett system för att lagra och organisera data."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är Python-listor?"}, {"role": "assistant", "content": "Listor är datastrukturer i Python som kan lagra flera värden."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är en funktion i Python?"}, {"role": "assistant", "content": "En funktion är ett kodblock som kan återanvändas."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är en variabel?"}, {"role": "assistant", "content": "En variabel är ett namn som refererar till ett värde i programmet."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är AI-etik?"}, {"role": "assistant", "content": "AI-etik handlar om ansvarsfull användning av artificiell intelligens."}]}
+{"messages": [{"role": "user", "content": "Fråga: Vad är naturligt språkbehandling?"}, {"role": "assistant", "content": "Naturligt språkbehandling är när datorer förstår och genererar mänskligt språk."}]}

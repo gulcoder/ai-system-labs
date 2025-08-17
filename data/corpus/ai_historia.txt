@@ -1,0 +1,1 @@
+Artificiell intelligens har en rik historia som sträcker sig tillbaka till 1950-talet. En av de mest inflytelserika pionjärerna var Alan Turing, som föreslog Turingtestet som ett sätt att mäta en maskins intelligens. Under de tidiga åren var forskningen fokuserad på symbolisk AI, där man försökte representera kunskap med logiska regler.

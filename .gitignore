@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test & coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Typkontroll
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Lint
+.ruff_cache/
+
+# Jupyter / IPython
+.ipynb_checkpoints
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env & secrets
+.env
+*.key
+*.pem

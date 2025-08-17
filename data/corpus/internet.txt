@@ -1,0 +1,1 @@
+Internet har sitt ursprung i ARPANET, ett forskningsprojekt som startades av det amerikanska försvaret på 1960-talet. Syftet var att skapa ett decentraliserat kommunikationsnätverk som kunde överleva en kärnvapenattack. World Wide Web, som utvecklades av Tim Berners-Lee på CERN 1989, gjorde internet tillgängligt och användbart för allmänheten.
