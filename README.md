@@ -150,7 +150,20 @@ answer = rag.answer(query, k=3) # Använd de 3 mest relevanta textstyckena
 print("\nFråga:", query)
 print("\nSvar:", answer)
 ```
+### Kodstandard & Stil
+Projektet strävar efter att följa moderna kodstandarder för att säkerställa hög kvalitet, läsbarhet och underhållbarhet. Följande verktyg och standarder utgör målet för projektet:
 
+- Formatering: black med en radlängd på 88 tecken.
+
+- Statisk Typkontroll: mypy --strict för att fånga typfel innan körning.
+
+- Linting: ruff för att säkerställa efterlevnad av PEP 8 och identifiera potentiella säkerhetsproblem.
+
+- Komplexitetsanalys: radon cc med ett mål på en cyklomatisk komplexitet under 10 för varje funktion.
+
+- Docstrings: Google-stil används för all dokumentation i koden, komplett med typhinvisningar.
+
+##### Notera: I den nuvarande versionen har kodbasen formaterats med black. Implementeringen av övriga verktyg (mypy, ruff, radon) är planerad men ännu inte genomförd.
 
 ### Testning
 Projektet har 100 % testtäckning. Kör hela testsviten och generera en täckningsrapport med följande kommando:
